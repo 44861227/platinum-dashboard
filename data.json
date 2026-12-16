@@ -1,14 +1,14 @@
 {
   "latest": {
     "date": "2026-12-16",
-    "updatedAt": "2026-12-16 04:50:08",
+    "updatedAt": "2026-12-16 20:00:00",
     "sge": {
-      "close": 410.27,
-      "open": 410.27,
-      "high": 410.27,
-      "low": 410.27,
+      "close": 411.08,
+      "open": 411.08,
+      "high": 411.08,
+      "low": 411.08,
       "change": 0,
-      "weightedAvg": 410.27,
+      "weightedAvg": 411.08,
       "volume": 0,
       "estimated": true
     },
@@ -16,7 +16,7 @@
       "pm": 1905.01,
       "am": 1902.01
     },
-    "rate": 6.6986
+    "rate": 6.7118
   },
   "history": [
     {
@@ -616,8 +616,8 @@
     },
     {
       "date": "2026-12-16",
-      "sge": 410.27,
-      "lbmaCny": 410.27
+      "sge": 411.08,
+      "lbmaCny": 411.08
     }
   ],
   "monthly2025": {
